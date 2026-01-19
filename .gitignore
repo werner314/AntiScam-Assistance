@@ -1,0 +1,22 @@
+# OS junk
+.DS_Store
+Thumbs.db
+._*
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Editor config
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Sensitive Data (Safety check)
+id_rsa
+*.pem
+secrets.env
+.env
